@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step Progress Bar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="step-progress">
+            <hr id="back-line">
+            <hr id="front-line">
+            <div class="step checked">
+                <i class="fa-solid fa-check"></i>
+                <small>Start</small>
+            </div>
+            <div class="step">
+                <i class="fa-solid fa-times"></i>
+            </div>
+            <div class="step">
+                <i class="fa-solid fa-times"></i>
+            </div>
+            <div class="step">
+                <i class="fa-solid fa-times"></i>
+            </div>
+            <div class="step">
+                <i class="fa-solid fa-times"></i>
+            </div>
+        </div>
+
+        <button class="btn" id="prev" dis>
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button class="btn" id="next">
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
